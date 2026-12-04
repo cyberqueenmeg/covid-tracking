@@ -4,4 +4,4 @@
 
 # This application was programmed in HTML, CSS, and JavaScript.
 
-# This application was programmed by Megan Howell, Chloe Rozalsky, Anjali Prabhu, Oceana Covington, and Adena Russel working for LITAS for Girls COVID-19 Projects, led by Anvita Gupta.
+# This application was programmed by Megan H, Chloe R, Anjali P, Oceana C, and Adena R working for LITAS for Girls COVID-19 Projects, led by Anvita Gupta.
